@@ -1,0 +1,55 @@
+/* resources/css/icam.css */
+/* Estilos adicionales opcionales para refinar detalles */
+
+html,
+body {
+    scroll-behavior: smooth;
+}
+
+::selection {
+    background: #64d1ff;
+    color: #13283a;
+}
+
+input::placeholder {
+    color: #9ca3af;
+}
+
+/* Transición genérica para elementos interactivos */
+.transition-base {
+    transition: all 0.25s ease;
+}
+
+/* Animación suave para aparición */
+@keyframes fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in {
+    animation: fade-in 0.6s ease-out;
+}
+
+/* Ajuste de scrollbar (solo navegadores basados en WebKit) */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #13283a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1f3c54;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #64d1ff;
+}

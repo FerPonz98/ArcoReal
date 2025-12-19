@@ -1,0 +1,203 @@
+:root {
+    --primary: #13283a;
+    --secondary: #64d1ff;
+    --accent: #f39200;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --bg: #f8fafc;
+    --ok: #0f9d58;
+    --bad: #dc2626;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: stretch;
+    margin-top: 14px;
+    margin-bottom: 6px;
+}
+
+.filters .field {
+    position: relative;
+    flex: 1 1 280px;
+    min-width: 240px;
+}
+
+.filters .field .icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9ca3af;
+    font-size: 16px;
+    pointer-events: none;
+}
+
+.filters .input {
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 0.6rem 0.9rem 0.6rem 2.2rem;
+    font-size: 0.9rem;
+    color: var(--text);
+    background: #fff;
+    outline: none;
+    transition: 0.15s;
+    box-shadow: 0 6px 14px -10px rgba(0, 0, 0, 0.18);
+}
+.filters .input::placeholder {
+    color: #9ca3af;
+}
+.filters .input:focus {
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 3px rgba(100, 209, 255, 0.25);
+}
+
+.filters .select {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 0.55rem 0.8rem;
+    font-size: 0.88rem;
+    color: var(--text);
+    background: #fff;
+    outline: none;
+    box-shadow: 0 6px 14px -10px rgba(0, 0, 0, 0.18);
+}
+.filters .select:focus {
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 3px rgba(100, 209, 255, 0.22);
+}
+
+.filters .btn {
+    border: none;
+    border-radius: 12px;
+    padding: 0.6rem 1rem;
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: 0.15s;
+}
+.filters .btn.primary {
+    background: var(--primary);
+    color: #fff;
+    box-shadow: 0 8px 18px -10px rgba(19, 40, 58, 0.35);
+}
+.filters .btn.primary:hover {
+    background: #0f1e2b;
+}
+.filters .btn.clear {
+    background: #fff;
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+.filters .btn.clear:hover {
+    background: #f3f4f6;
+}
+
+.filters .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+.filters .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px dashed #d1d5db;
+    color: #374151;
+    background: #fff;
+    border-radius: 999px;
+    padding: 0.4rem 0.7rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+.filters .chip .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background: #64d1ff;
+}
+.filters .chip .clearx {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    color: #6b7280;
+    border-radius: 999px;
+    padding: 0.2rem 0.5rem;
+    font-size: 0.72rem;
+    cursor: pointer;
+}
+.filters .chip .clearx:hover {
+    background: #f3f4f6;
+}
+
+/* Tabla */
+.table-wrap {
+    overflow-x: auto;
+}
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 22px -12px rgba(0, 0, 0, 0.16);
+}
+.table th {
+    text-align: left;
+    padding: 12px;
+    font-size: 0.85rem;
+    color: #111827;
+    background: #f3f4f6;
+    border-bottom: 1px solid #e5e7eb;
+}
+.table td {
+    padding: 12px;
+    font-size: 0.9rem;
+    color: #1f2937;
+    border-bottom: 1px solid #f3f4f6;
+}
+.table tr:last-child td {
+    border-bottom: none;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border-radius: 999px;
+    padding: 0.35rem 0.65rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+}
+.badge.dark {
+    background: #13283a;
+    color: #fff;
+}
+.link {
+    color: #064f96;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-decoration: none;
+}
+.link:hover {
+    text-decoration: underline;
+}
+
+.btn.danger {
+    background: #dc2626;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 0.45rem 0.7rem;
+    font-size: 0.78rem;
+    cursor: pointer;
+}
+.btn.danger:hover {
+    background: #b91c1c;
+}
